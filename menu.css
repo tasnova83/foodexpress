@@ -1,0 +1,358 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body {
+  background: #ffffff;
+  color: #333;
+}
+.menu-container {
+  width: 100%;
+  height: 80px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px;
+  position: fixed;
+  z-index: 1000;
+}
+.logo{
+  width: 25%;
+  height: 80px;
+  background: linear-gradient(90deg, #ff7b00, #ffc70e); /* gradient colors */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  float: left;
+  text-align: center;
+}
+.logo a{
+    text-decoration: none;
+}
+.logo h2 {
+  font-size: 28px;
+  margin: 0;
+  line-height: 80px;
+  font-family: cursive;
+}
+.menu-item {
+  width: 60%;
+  height: 80px;
+}
+.menu-item ul {
+  list-style: none;
+}
+.menu-item ul li {
+  float: left;
+  line-height: 80px;
+  text-align: center;
+  width: 120px;
+  position: relative;
+}
+.menu-item ul li a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 20px;
+  display: block;
+  transition: 0.3s;
+}
+.menu-item ul li:hover {
+  background: #ffffff;
+}
+.menu-item ul li:hover > a {
+  color: #ff7b00;
+}
+
+
+.menu-icon{
+  width: 10%;
+  height: 80px;
+  float: right;
+}
+.menu-icon i{
+  float: right;
+  color: #ffffff;
+  line-height: 80px;
+  padding: 0px 20px;
+  font-size: 25px;
+  display: none;
+}
+.mobile-menu{
+  width: 100%;
+  height: auto;
+  background: rgb(0, 0, 0);
+  position: fixed;
+  top: 80px;
+  z-index: 1000;
+}
+.mobile-menu ul li{
+  font-size: 22px;
+  line-height: 60px;
+  border-top: 2px solid #ffffff;
+}
+.mobile-menu ul li a{
+  text-decoration: none;
+  color: #ffffff;
+  padding-left: 40px;
+}
+.mobile-menu ul li ul li a{
+  padding-left: 80px;
+}
+.mobile-menu ul li ul li ul li a{
+  padding-left: 120px;
+}
+.mobile-menu ul li i{
+  float: right;
+  color: #ffffff;
+  line-height: 60px;
+  padding: 0px 40px;
+  border-left: 2px solid #ffffff;
+}
+/*----Menu Section End------*/
+.foods{
+  width: 100%;
+  height:2200px;
+  background: #e9e9e9;
+  padding-top: 50px;
+}
+.foods h2{
+  text-align: center;
+  font-weight: bold;
+  font-size: 40px;
+  color: #000000;
+  padding-top: 50px;
+}
+.foods p{
+  padding-top: 10px;
+  text-align: center;
+  font-size: 20px;
+  color: #474747;
+}
+.foods-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 50px;
+  justify-content: center;
+  padding-top: 50px;
+}
+.heading-b h2{
+  color: #020202;
+  font-size: 30px;
+  text-decoration: underline;
+}
+.foods-card {
+  width:250px ;
+  height: 300px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  text-align: center;
+  transition: 1s;
+}
+.foods-card img{
+  width: 200px;
+  height: 180px;
+}
+.foods-card h2{
+    font-size: 25px;
+    padding-top: 5px;
+}
+.foods-card p{
+    font-size: 15px;
+}
+.foods-card:hover {
+  transform: translateY(-5px);
+}
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #ff7b00;
+  color: rgb(0, 0, 0);
+  border-radius: 8px;
+  transition: 1s;
+  border: none;
+  font-weight: bold;
+}
+.btn:hover{
+    background: rgb(206, 206, 206) ;
+    color: #000000;
+    transform: scale(1.0);
+}
+.heading-p{
+  width: 100%;
+  height: auto;
+  background: #e9e9e9;
+}
+.heading-p h2{
+  color: #020202;
+  font-size: 30px;
+  text-decoration: underline;
+}
+.heading-d{
+  width: 100%;
+  height: auto;
+  background: #e9e9e9;
+}
+.heading-d h2{
+  color: #020202;
+  font-size: 30px;
+  text-decoration: underline;
+}
+/*-------footer section start------*/
+.footer-container{
+  width: 100%;
+  height: 300px;
+  background-color: #ffffff;
+  display: flex;
+}
+.col-1{
+  width: 26%;
+  background-color: #ffffff;
+  margin: 10px;
+}
+.logo2{
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(90deg, #ff7b00, #ffc70e); /* gradient colors */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex;
+  margin-left:20px ;
+  margin-top: 30px;
+}
+.logo2 h2{
+    color: #f2f2f2;
+    line-height: 80px;
+    font-size: 31px;
+    margin-left: 10px;
+}
+.col-1 p{
+  background-color: #ffffff;
+  color: #000000;
+  margin-left: 30px;
+  padding-top: 5px;
+}
+.icon{
+  width: 100%;
+  height: 80px;
+}
+.icon i{
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 50%;
+    color: #ff7b00;
+    background:#ffffff;
+    margin: 5px;
+    padding-left: 10px;
+    padding-top: 10px;
+    font-size: 20px;
+    float: left;
+    transition: 1s;
+}
+.icon i:hover {
+    transform: scale(1.2);
+}
+.col-2{
+  width: 15%;
+  background-color: #ffffff;
+  margin: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.col-2 h1{
+  color: #000000;
+  font-size: 20px;
+  padding-top: 50px;
+  padding-left: 35px;
+}
+.col-2 ul li{
+    list-style: none;
+    padding-top: 18px;
+    padding-left: 35px;
+}
+.col-2 ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 15px;
+}
+.col-2 ul li a:hover{
+  color: #ff7b00;
+}
+.col-3{
+  width: 18%;
+  background-color: #ffffff;
+  margin: 10px;
+}
+.col-3 h1{
+  color: #000000;
+  font-size: 20px;
+  padding-top: 50px;
+  padding-left: 35px;
+}
+.col-3 ul li{
+    list-style: none;
+    padding-top: 18px;
+    padding-left: 35px;
+}
+.col-3 ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 15px;
+}
+.col-3 ul li a:hover{
+  color: #ff7b00;
+}
+.col-4{
+  width: 18%;
+  background-color: #ffffff;
+  margin: 10px;
+}
+.col-4 h1{
+  color: #000000;
+  font-size: 20px;
+  padding-top: 50px;
+  padding-left: 35px;
+}
+.col-4 ul li{
+    list-style: none;
+    padding-top: 18px;
+    padding-left: 35px;
+}
+.col-4 ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 15px;
+}
+.col-4 ul li a:hover{
+  color: #ff7b00;
+}
+.col-5{
+  width: 16%;
+  background-color: #ffffff;
+  margin: 10px;
+}
+.col-5 h1{
+  color: #000000;
+  font-size: 20px;
+  padding-top: 50px;
+  padding-left: 35px;
+}
+.col-5 ul li{
+    list-style: none;
+    padding-top: 18px;
+    padding-left: 35px;
+}
+.col-5 ul li a{
+    text-decoration: none;
+    color: #000000;
+    font-size: 15px;
+}
+.col-5 ul li a:hover{
+  color: #ff7b00;
+}
+/*-------footer section end------*/

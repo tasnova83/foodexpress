@@ -1,0 +1,223 @@
+@media screen and (max-width: 1064px){
+  .menu-container{
+    width: 100%;
+    height: 80px;
+    background-color: #000000;
+    display: inline-block;
+    position: fixed;
+  }
+  .logo {
+    width: 50%;
+    text-align: left;
+  }
+
+  .logo h2 {
+    margin-left: 10px;
+    font-size: 28px;
+  }
+  .menu-icon{
+    display: block;
+  }
+  .menu-item{
+        display: none;
+  }
+  .menu-icon i{
+        display: inline-block;
+        padding-right: 5px;
+  }
+  /*-------hero section start------*/
+  .hero-container {
+    flex-direction: column;
+    height: auto;
+    padding-top: 120px;
+  }
+
+  .hero-text {
+    width: 100%;
+    padding: 0 30px;
+    text-align: center;
+  }
+
+  .hero-text h1,
+  .hero-text p,
+  .hero-btn {
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .hero-img {
+    width: 100%;
+    justify-content: center;
+    padding-top: 30px;
+  }
+
+  .hero-img img {
+    width: 380px;
+    height: auto;
+  }
+/*----Hero Section End------*/
+/*----Popular Section Start------*/
+.popular {
+    height: auto;
+  }
+
+  .popular h2,
+  .popular p {
+    padding-left: 10px;
+    text-align: center;
+  }
+
+  .pop-card1{
+  width: 90%;
+  background-image: url(img/pizzaa.jpg);
+  }
+  .pop-card2,
+  .pop-card3 {
+    width: 90%;
+  }
+  .pop-card4 {
+  width: 90%;
+  background-image: url(img/hotdoog.jpg);
+}
+  .pop-card1 h3,
+  .pop-card2 h3,
+  .pop-card3 h3,
+  .pop-card4 h3{
+    text-align: left;
+  }
+  .pop-card1 p,
+  .pop-card2 p,
+  .pop-card3 p,
+  .pop-card4 p{
+    text-align: left;
+
+  }
+
+/*----Popular Section End------*/  
+
+/* ---- About Section ---- */
+  .about-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about-images img {
+    margin-top: 20px;
+  }
+
+  .image-text h6 {
+    padding-top: 10px;
+  }
+
+/*----About Section End------*/
+
+/* ---- Services Section ---- */
+  .services-container {
+    height: auto;
+    padding-bottom: 50px;
+  }
+  .services {
+    justify-content: center;
+  }
+  .services-card {
+  width:340px ;
+  height: 300px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding-left:25px;
+  text-align: center;
+  transition: 1s;
+  margin-top: 30px;
+}
+/* ----Services Section End---- */ 
+
+/* ----Testimonial Section Start---- */
+  .testimonial-container {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tes-text {
+    width: 100%;
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .t-cards {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .tes-card2 {
+    width: 90%;
+    margin: 20px auto;
+  }
+/* ----Testimonial Section End---- */  
+/* ---- Newsletter Section Start---- */
+  .newsletter-container {
+    height: auto;
+    padding-bottom: 60px;
+  }
+
+  .newsletter-box {
+    margin: 40px auto;
+  }
+/* ---- Newsletter Section End---- */
+/* ---- Footer Section Start---- */
+.footer-container {
+    flex-direction: column;
+    align-items: center;
+    height: auto; /* height flexible */
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .col-1, .col-2, .col-3, .col-4, .col-5 {
+    width: 90%;
+    margin: 10px 0;
+  }
+
+  .logo2 {
+    justify-content: center;
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .logo2 h2 {
+    line-height: 50px;
+    text-align: center;
+    font-size: 28px;
+    margin-left: 10px;
+    padding-top: 15px;
+  }
+
+  .col-2 h1, .col-3 h1, .col-4 h1, .col-5 h1 {
+    padding-top: 20px;
+    padding-left: 0;
+    text-align: center;
+    font-size: 18px;
+  }
+
+  .col-2 ul li, .col-3 ul li, .col-4 ul li, .col-5 ul li {
+    padding-top: 10px;
+    padding-left: 0;
+    text-align: center;
+  }
+
+  .col-2 ul li a, .col-3 ul li a, .col-4 ul li a, .col-5 ul li a {
+    font-size: 18px;
+  }
+
+  .icon {
+    justify-content: center;
+    
+  }
+
+  .icon i {
+    float: none;
+    margin: 7px;
+    padding-left: 55px;
+  }
+}
+/* ---- Footer Section End---- */

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+  integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+  crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+<!----Menu Section Start------>   
+  <div class="menu-container">
+    <div class="logo">
+      <h2>FoodExpress</h2>
+    </div>
+    <div class="menu-item">
+      <ul>
+        <li class="click-menu"><a href="#home">Home</a></li>
+        <li><a href="menu.html" target="_blank">Food</a>
+          <ul>
+            <li><a href="">Pizza</a></li>
+            <li><a href="">Burgers</a></li>
+            <li><a href="">Desserts</a></li>
+            <li><a href="">Drinks</a></li>
+          </ul>
+        </li>
+        <li class="click-menu"><a href="#services">Service</a></li>
+        <li class="click-menu"><a href="#about">About</a></li>
+        <li class="click-menu"><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="menu-icon">
+      <i class="fa-solid fa-bars mobile-show"></i>
+      <i class="fa-solid fa-xmark mobile-hide"></i>
+    </div>
+  </div>
+    <div class="mobile-menu">
+      <ul>
+        <li class="click-menu"><a href="#home">Home</a></li>
+        <li><a href="#food" target="_blank">Food</a>
+          <i class="fa-solid fa-angle-up courses-hide"></i>
+          <i class="fa-solid fa-angle-down courses-show"></i>
+          <ul class="menu-dropdown">
+            <li><a href="">Pizza</a></li>
+            <li><a href="">Burgers</a></li>
+            <li><a href="">Desserts</a></li>
+            <li><a href="">Drinks</a></li>
+          </ul>
+        </li>
+        <li class="click-menu"><a href="#about">About Us</a></li>
+        <li class="click-menu"><a href="#order">Order</a></li>
+        <li class="click-menu"><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+<!----Menu Section End------>    
+
+<!-------hero section start------>
+<div id="home" class="hero-container">
+    <div class="hero-text ">
+      <h1>Delicious Food <br><span style="color: #ff7b00;">Delivered</span> To Your Door</h1>
+      <p>Enjoy fresh, tasty, and hygienic meals from your most favorite restaurants everywhere.
+        Fast delivery, easy ordering, and unforgettable flavors — all in one place.</p>
+      <div class="hero-btn">
+      <button class="home-button"><a href="#food">Explore Food</a></button>
+      <button class="home-button"><a href="#order">Order Now</a></button>
+      </div>
+    </div>
+    <div class="hero-img ">
+      <img src="img/hero.png">
+    </div>
+</div>
+<!-------hero section end------>
+
+<!----Popular Section Start------>
+<div id="food" class="popular">
+    <h2>Our <span style="color: #ff7b00;">Popular</span> Categories</h2>
+    <p>Choose your favorite meals prepared with love and quality ingredients.</p>
+  <div class="pop-cards">
+  <div class="pop-card1">
+    <h3>Pepperoni Pizza</h3>
+    <p>Free Delivery for first order</p>
+    <button>Order Now</button>
+</div>
+
+<div class="pop-card2">
+  <h3>King Burger</h3>
+  <p>Flats 20% discount<br> on Sunday</p>
+  <button>Order Now</button>
+</div>
+
+<div class="pop-card3">
+  <h3>Crispy Fried Chicken</h3>
+   <p>Get 20% discount<br> on your order</p>
+   <button>Order Now</button>
+</div>
+
+<div class="pop-card4">
+  <h3>BBQ Hotdog</h3>
+   <p>Free Delivery for first order</p>
+   <button>Order Now</button>
+</div>
+</div>
+</div>
+<!----Popular Section End------>
+
+<!----About Section Start------>   
+<div id="about" class="about-container">
+    <div class="about-images">
+      <img src="img/about.jpg" alt="Main Image">
+    </div>
+    <div class="image-text">
+      <h6>— ABOUT US</h6>
+      <h2>Built on <span style="color: #ff7b00;">Quality</span><br> Powered by Taste</h2>
+      <p>Our passion for great food and high-quality service ensures that every order delivers satisfaction to your doorstep.</p>
+      <h4><i style="color: #ff7b00;" class="fa-solid fa-circle-check"></i>Fast & Reliable Delivery</h4>
+      <h4><i style="color: #ff7b00;" class="fa-solid fa-circle-check"></i>Fresh & Quality Ingredients</h4>
+      <h4><i style="color: #ff7b00; padding-bottom: 40px;" class="fa-solid fa-circle-check"></i>Easy Online Ordering</h4>
+      <a href="">Learn more..</a>
+</div>
+</div>
+<!----About Section End------> 
+
+<!----Service Section Start------>
+<div id="services" class="services-container">
+  <h6>— OUR SERVICES</h6>
+  <h2>Delivering Delicious Flavors and<br>Convenience Right to <span style="color: #ff7b00;">Your Doorstep</span></h2>
+    <p>Enjoy freshly prepared meals crafted with care,<br> delivered fast so you can savor every bite without any hassle or wait.</p>
+  <div class="services">
+    <div class="services-card">
+    <img src="img/burger2.png">
+    <h2>Double Burger</h2>
+    <button style="background-color: #ffde59;" class="btn">Order Now</button>
+  </div>
+  <div class="services-card">
+    <img src="img/drinks.png">
+    <h2>Special Drinks</h2>
+    <button style="background-color: #ff751f;" class="btn">Order Now</button>
+  </div>
+  <div class="services-card">
+    <img src="img/pizza2.png">
+    <h2>BBQ Pizza</h2>
+    <button style="background-color: #ff5757;" class="btn">Order Now</button>
+  </div>
+  <div class="services-card">
+    <img src="img/cofeee.png">
+    <h2>Cold Coffee</h2>
+    <button style="background-color: #8c52ff;" class="btn">Order Now</button>
+  </div>
+  <div class="services-card">
+    <img src="img/hotdog2.png">
+    <h2>Spicy Hotdog</h2>
+    <button style="background-color: #38B6FF ;" class="btn">Order Now</button>
+  </div>
+  </div>
+  </div>
+<!----Service Section End------> 
+<!----Testimonial Section Start------> 
+<div class="testimonial-container">
+  <div class="tes-text">
+  <h6>— TESTIMONIAL</h6>
+  <h2>What our customer<br>say <span style="color: #ff7b00;">About Us</span></h2>
+    <p>Real feedback from people who enjoy our food, service, and fast delivery—every single time.</p>
+    <button><a href="">View All Reviews..</a></button>
+    </div>
+      <div class="t-cards">
+    <div class="tes-card2">
+    <div class="left-content2">
+      <div class="tes-img2">
+        <img src="img/client.png">
+      </div>
+      <div class="client-info2">
+        <h2>Safwan Ahmed</h2>
+        <h4>Manager of Boston.Ltd</h4>
+        <p class="rating2">⭐ ⭐ ⭐ ⭐ ⭐ <span>5.0</span></p>
+      </div>
+    </div>
+
+    <p style="padding-top: 20px; color: #2b2b2b;" class="review2">From placing the order to receiving the food, everything was 
+      absolutely smooth. The meals were fresh, flavorful, and delivered hot. You can 
+      really taste the quality in every bite. Highly recommended for anyone who
+     values good food and reliable service.
+    </p>
+  </div>
+    </div>
+    </div>
+<!----Testimonial Section End------>
+<!----Newsletter Section Start------>
+<div id="newsletter" class="newsletter-container">
+<h2>Subscribe to our <span style="color: #ff7b00;">Newsletter</span></h2>
+    <p>Real feedback from people who enjoy our food, service, and fast delivery—every single time.</p>
+    <div class="newsletter-box">
+  <input type="email" placeholder="Enter your email here" />
+  <button>Subscribe</button>
+</div>
+</div>
+<!----Newsletter Section End------>
+
+<!-------footer section start------>
+<div id="contact" class="footer-container">
+  <div class="col-1">
+    <div class="logo2">
+      <h2>FoodExpress</h2>
+      </div>
+      <p>Enjoy fresh, tasty, and hygienic meals from your favorite restaurants.
+      Fast delivery, easy ordering, and unforgettable flavors — all in one place.</p>
+      <div class="icon">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-pinterest-p"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+  </div>
+  <div class="col-2">
+          <h1>Explore</h1>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#services">Service</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+  </div>
+  <div class="col-3">
+    <h1>User Services</h1>
+          <ul>
+            <li><a href="">Account</a></li>
+            <li><a href="">Testimonial</a></li>
+            <li><a href="#newsletter">Newsletter</a></li>
+          </ul>
+  </div>
+  <div class="col-4">
+    <h1>Our Information</h1>
+          <ul>
+            <li><a href="">Privacy</a></li>
+            <li><a href="">Term and Conditions</a></li>
+            <li><a href="">Payment Methods</a></li>
+          </ul>
+  </div>
+  <div class="col-5">
+    <h1>Contact Info</h1>
+          <ul>
+            <li><a href="">+0123456789</a></li>
+            <li><a href="">foodexpress@gmail.com</a></li>
+            <li><a href="">House 12,Road 5,<br>Sector 4,Uttara,Dhaka</a></li>
+          </ul>
+  </div>
+</div>
+<!-------footer section end------>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
